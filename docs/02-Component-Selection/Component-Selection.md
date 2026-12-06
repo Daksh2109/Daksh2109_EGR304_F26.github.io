@@ -358,25 +358,6 @@ The Curiosity Nano development board was already available for the project and d
 | RE2 | MOTOR_IN1 | Output | Digital | Provides the motor control signal |
 | RC7 | Motor_Sleep | Output | Digital | Original DRV8874 sleep control signal |
 
-### MCC Pin Configuration
-
-| GPIO Pin | Direction | Analog Mode | Initial Output | Internal Pull-Up |
-|---|---|---|---|---|
-| RD0 | Input | Disabled | N/A | Disabled |
-| RD2 | Input | Disabled | N/A | Disabled |
-| RD1 | Output | Disabled | LOW | Disabled |
-| RE2 | Output | Disabled | LOW | Disabled |
-| RC7 | Output | Disabled | LOW | Disabled |
-
-The manual pushbutton uses an external 10kΩ pull-up resistor to maintain a HIGH logic level when the button is not pressed.
-
-When the button is pressed, the input is connected to ground and the microcontroller detects a LOW logic level.
-
-The DISPENSE_REQ input uses an external 10kΩ pull-down resistor to maintain a LOW logic level when no dispensing request is present.
-
-When the team control subsystem sends a HIGH signal, the microcontroller is intended to initiate the dispensing operation.
-
-The external red debug LED is controlled through the RD1 digital output and a current-limiting resistor.
 
 ### Microcontroller Subsystems Used
 
