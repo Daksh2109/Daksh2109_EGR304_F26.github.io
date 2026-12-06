@@ -8,5 +8,6 @@ The purpose of this block diagram is to show the overall electrical layout of my
 
 ##  Block Diagram 
 
-<img width="632" height="610" alt="Screenshot 2026-10-30 194906" src="https://github.com/user-attachments/assets/280e553d-79ff-4cb7-9a02-c7ecf2ddbfd8" />
+<img width="628" height="600" alt="Screenshot 2026-12-06 134614" src="https://github.com/user-attachments/assets/5b7270b5-ed89-421c-8351-6803cd54cc19" />
+
 
