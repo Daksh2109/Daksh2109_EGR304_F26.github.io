@@ -851,15 +851,6 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#mcc-pin-configuration" class="md-nav__link">
-    <span class="md-ellipsis">
-      MCC Pin Configuration
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
   <a href="#microcontroller-subsystems-used" class="md-nav__link">
     <span class="md-ellipsis">
       Microcontroller Subsystems Used
@@ -1469,15 +1460,6 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#mcc-pin-configuration" class="md-nav__link">
-    <span class="md-ellipsis">
-      MCC Pin Configuration
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
   <a href="#microcontroller-subsystems-used" class="md-nav__link">
     <span class="md-ellipsis">
       Microcontroller Subsystems Used
@@ -2001,60 +1983,6 @@
 </tr>
 </tbody>
 </table>
-<h3 id="mcc-pin-configuration">MCC Pin Configuration</h3>
-<table>
-<thead>
-<tr>
-<th>GPIO Pin</th>
-<th>Direction</th>
-<th>Analog Mode</th>
-<th>Initial Output</th>
-<th>Internal Pull-Up</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>RD0</td>
-<td>Input</td>
-<td>Disabled</td>
-<td>N/A</td>
-<td>Disabled</td>
-</tr>
-<tr>
-<td>RD2</td>
-<td>Input</td>
-<td>Disabled</td>
-<td>N/A</td>
-<td>Disabled</td>
-</tr>
-<tr>
-<td>RD1</td>
-<td>Output</td>
-<td>Disabled</td>
-<td>LOW</td>
-<td>Disabled</td>
-</tr>
-<tr>
-<td>RE2</td>
-<td>Output</td>
-<td>Disabled</td>
-<td>LOW</td>
-<td>Disabled</td>
-</tr>
-<tr>
-<td>RC7</td>
-<td>Output</td>
-<td>Disabled</td>
-<td>LOW</td>
-<td>Disabled</td>
-</tr>
-</tbody>
-</table>
-<p>The manual pushbutton uses an external 10kΩ pull-up resistor to maintain a HIGH logic level when the button is not pressed.</p>
-<p>When the button is pressed, the input is connected to ground and the microcontroller detects a LOW logic level.</p>
-<p>The DISPENSE_REQ input uses an external 10kΩ pull-down resistor to maintain a LOW logic level when no dispensing request is present.</p>
-<p>When the team control subsystem sends a HIGH signal, the microcontroller is intended to initiate the dispensing operation.</p>
-<p>The external red debug LED is controlled through the RD1 digital output and a current-limiting resistor.</p>
 <h3 id="microcontroller-subsystems-used">Microcontroller Subsystems Used</h3>
 <table>
 <thead>
