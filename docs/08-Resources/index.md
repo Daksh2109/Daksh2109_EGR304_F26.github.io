@@ -35,13 +35,13 @@ The complete electrical design and manufacturing files are available on the PCB 
 
 ## Engineering Documentation
 
-- [Individual Block Diagram](../01-Block-Diagram/)
-- [Component Selection](../02-Component-Selection/)
-- [Bill of Materials](../03-BOM/)
-- [Schematic Design](../04-Schematic/)
-- [Power Budget](../05-Power-Budget/)
-- [PCB Design](../06-PCB-Design/)
-- [Hardware V2.0](../07-Hardware-V2.0/)
+- [Individual Block Diagram](../01-Block-Diagram/Block-Diagram.md)
+- [Component Selection](../02-Component-Selection/Component-Selection.md)
+- [Bill of Materials](../03-BOM/BOM.md)
+- [Schematic Design](../04-Schematic/Schematic.md)
+- [Power Budget](../05-Power-Budget/Power-Budget.md)
+- [PCB Design](../06-PCB-Design/PCB-Design.md)
+- [Hardware V2.0](../07-Hardware-V2.0/index.md)
 
 ---
 
