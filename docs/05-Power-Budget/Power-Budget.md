@@ -341,3 +341,4 @@ Overall, the subsystem is expected to operate within the nominal capacity of the
 - [DRV8874 Motor Driver Datasheet](https://www.ti.com/lit/ds/symlink/drv8874.pdf)
 - [L7805CV Linear Regulator Datasheet](https://www.st.com/resource/en/datasheet/l78.pdf)
 - [Microchip PIC18F57Q43 Curiosity Nano](https://www.microchip.com/)
+- [Download Final Power Budget Spreadsheet (.xlsx)](EGR304_Power_Budget_Final.xlsx)
