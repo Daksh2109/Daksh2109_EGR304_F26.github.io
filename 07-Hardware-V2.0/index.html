@@ -29,7 +29,7 @@
 
     
       
-        <title>Index - EGR 304 Daksh Data Sheet</title>
+        <title>Hardware V2.0 - EGR 304 Daksh Data Sheet</title>
       
     
     
@@ -82,6 +82,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#hardware-v20" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -113,7 +118,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Index
+              Hardware V2.0
             
           </span>
         </div>
@@ -844,6 +849,472 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      Overview
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#original-hardware-design" class="md-nav__link">
+    <span class="md-ellipsis">
+      Original Hardware Design
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Original Hardware Design">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#original-schematic" class="md-nav__link">
+    <span class="md-ellipsis">
+      Original Schematic
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-motor-driver-footprint-improvement" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Motor Driver Footprint Improvement
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Motor Driver Footprint Improvement">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#problem-identified" class="md-nav__link">
+    <span class="md-ellipsis">
+      Problem Identified
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#temporary-solution" class="md-nav__link">
+    <span class="md-ellipsis">
+      Temporary Solution
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proposed-v20-improvement" class="md-nav__link">
+    <span class="md-ellipsis">
+      Proposed V2.0 Improvement
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#expected-benefit" class="md-nav__link">
+    <span class="md-ellipsis">
+      Expected Benefit
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-motor-driver-and-power-supply-compatibility" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Motor Driver and Power Supply Compatibility
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Motor Driver and Power Supply Compatibility">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#problem-identified_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Problem Identified
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proposed-v20-improvement_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Proposed V2.0 Improvement
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#expected-benefit_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Expected Benefit
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-additional-electrical-test-points" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Additional Electrical Test Points
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Additional Electrical Test Points">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#problem-identified_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Problem Identified
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proposed-v20-improvement_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Proposed V2.0 Improvement
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#expected-benefit_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Expected Benefit
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-additional-header-pins" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Additional Header Pins
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Additional Header Pins">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#problem-identified_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      Problem Identified
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proposed-v20-improvement_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      Proposed V2.0 Improvement
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#expected-benefit_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      Expected Benefit
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-external-debug-led-improvement" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. External Debug LED Improvement
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. External Debug LED Improvement">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#problem-identified_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      Problem Identified
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proposed-v20-improvement_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      Proposed V2.0 Improvement
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#expected-benefit_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      Expected Benefit
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-power-regulation-and-thermal-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Power Regulation and Thermal Management
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Power Regulation and Thermal Management">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#problem-identified_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      Problem Identified
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proposed-v20-improvement_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      Proposed V2.0 Improvement
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#expected-benefit_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      Expected Benefit
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-motor-current-protection" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Motor Current Protection
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Motor Current Protection">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#problem-identified_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      Problem Identified
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proposed-v20-improvement_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      Proposed V2.0 Improvement
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#expected-benefit_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      Expected Benefit
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-firmware-and-hardware-integration" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Firmware and Hardware Integration
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Firmware and Hardware Integration">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#problem-identified_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      Problem Identified
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proposed-v20-improvement_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      Proposed V2.0 Improvement
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#expected-benefit_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      Expected Benefit
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-pcb-manufacturing-and-assembly-improvements" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. PCB Manufacturing and Assembly Improvements
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. PCB Manufacturing and Assembly Improvements">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#problem-identified_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      Problem Identified
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#proposed-v20-improvement_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      Proposed V2.0 Improvement
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#expected-benefit_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      Expected Benefit
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-improved-hardware-testing-procedure" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. Improved Hardware Testing Procedure
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hardware-v10-and-v20-comparison" class="md-nav__link">
+    <span class="md-ellipsis">
+      Hardware V1.0 and V2.0 Comparison
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contribution-to-product-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      Contribution to Product Requirements
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Conclusion
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -866,7 +1337,541 @@
   
 
 
-  <h1>Index</h1>
+<h1 id="hardware-v20">Hardware V2.0</h1>
+<h2 id="overview">Overview</h2>
+<p>The first version of the motor-control subsystem for Team 101's Automatic Pet Food Dispenser was designed using KiCad, manufactured as a printed circuit board, assembled, and subjected to hardware testing.</p>
+<p>The subsystem was designed to receive automatic dispensing requests from the team's control subsystem and manual dispensing requests from a pushbutton. The PIC18F57Q43 Curiosity Nano processes these inputs and generates control signals intended to operate the DC gearmotor through an H-bridge motor driver.</p>
+<p>Although the original design addressed the primary electrical requirements of the subsystem, several limitations were identified during PCB assembly and hardware testing.</p>
+<p>The purpose of Hardware V2.0 is to identify these limitations and propose improvements that would increase the reliability, functionality, manufacturability, and ease of troubleshooting of a future hardware revision.</p>
+<hr />
+<h2 id="original-hardware-design">Original Hardware Design</h2>
+<p>The original motor-control subsystem consisted of the following major components:</p>
+<ul>
+<li>PIC18F57Q43 Curiosity Nano microcontroller</li>
+<li>DFRobot FIT0492-B 12V DC gearmotor</li>
+<li>Texas Instruments DRV8874 H-bridge motor driver</li>
+<li>STMicroelectronics L7805CV linear voltage regulator</li>
+<li>12V DC external power supply</li>
+<li>Manual activation pushbutton</li>
+<li>External red debug LED</li>
+<li>Communication connector</li>
+<li>Supporting resistors and capacitors</li>
+<li>Input protection fuse</li>
+</ul>
+<p>The original PCB was designed to integrate the power regulation, motor control, microcontroller, and communication circuitry into a single hardware assembly.</p>
+<h3 id="original-schematic">Original Schematic</h3>
+<!-- Insert the original schematic image here -->
+
+<p>The original schematic provides the basis for identifying the proposed improvements for Hardware V2.0.</p>
+<hr />
+<h2 id="1-motor-driver-footprint-improvement">1. Motor Driver Footprint Improvement</h2>
+<h3 id="problem-identified">Problem Identified</h3>
+<p>The most significant issue encountered during hardware assembly was the physical incompatibility between the DRV8874 motor driver and the footprint implemented on the manufactured PCB.</p>
+<p>The purchased DRV8874 uses a small surface-mount package that could not be directly installed into the mounting arrangement provided on the PCB.</p>
+<p>Although the component was electrically suitable for the intended motor-control application, the physical footprint prevented successful installation.</p>
+<h3 id="temporary-solution">Temporary Solution</h3>
+<p>To address this issue, the FAN8100N motor driver was attempted as a temporary replacement using external jumper-wire connections.</p>
+<p>The replacement motor driver introduced several limitations:</p>
+<ul>
+<li>Lower operating supply voltage.</li>
+<li>Lower peak motor current capability.</li>
+<li>Different pinout and control interface.</li>
+<li>Additional external wiring.</li>
+<li>Increased difficulty during troubleshooting.</li>
+<li>Reduced compatibility with the selected 12V motor.</li>
+</ul>
+<p>The main supply voltage was reduced to 9V during replacement testing.</p>
+<p>Successful motor operation was not established using this configuration.</p>
+<h3 id="proposed-v20-improvement">Proposed V2.0 Improvement</h3>
+<p>For Hardware V2.0, the PCB would be redesigned using the correct manufacturer-recommended DRV8874 footprint.</p>
+<p>The following steps would be completed before manufacturing:</p>
+<ul>
+<li>Verify the exact manufacturer part number.</li>
+<li>Review the component package dimensions.</li>
+<li>Verify the pin spacing and numbering.</li>
+<li>Use the correct surface-mount footprint.</li>
+<li>Include the recommended exposed thermal pad.</li>
+<li>Compare the physical component with a 1:1 PCB layout printout.</li>
+<li>Verify the component placement using the KiCad 3D viewer.</li>
+<li>Confirm that the component can be assembled using the available soldering equipment.</li>
+</ul>
+<p>If surface-mount assembly remains impractical, an appropriately rated motor driver module or alternative motor driver package could be considered.</p>
+<h3 id="expected-benefit">Expected Benefit</h3>
+<p>Correcting the motor driver footprint would eliminate the need for temporary jumper-wire connections and allow the subsystem to use a motor driver compatible with the intended 12V motor supply.</p>
+<p>This would improve electrical reliability, mechanical stability, assembly quality, and overall system integration.</p>
+<hr />
+<h2 id="2-motor-driver-and-power-supply-compatibility">2. Motor Driver and Power Supply Compatibility</h2>
+<h3 id="problem-identified_1">Problem Identified</h3>
+<p>The original motor-control subsystem was designed around a 12V DC gearmotor and a DRV8874 motor driver.</p>
+<p>The attempted FAN8100N replacement required a reduced 9V supply because of its lower motor supply voltage limit.</p>
+<p>Operating the selected motor below its rated voltage can affect its speed, available torque, startup behavior, and dispensing performance.</p>
+<p>The replacement driver also has a lower peak current capability than the originally selected DRV8874.</p>
+<h3 id="proposed-v20-improvement_1">Proposed V2.0 Improvement</h3>
+<p>Hardware V2.0 would return to the original 12V power supply configuration using a correctly installed DRV8874 or another motor driver with suitable voltage, current, and thermal ratings.</p>
+<p>The motor driver would be evaluated against the following requirements:</p>
+<ul>
+<li>Compatibility with the 12V motor supply.</li>
+<li>Sufficient continuous motor current capability.</li>
+<li>Ability to accommodate motor startup current.</li>
+<li>Appropriate current regulation or protection.</li>
+<li>Compatibility with the microcontroller's digital outputs.</li>
+<li>Adequate thermal performance.</li>
+<li>Practical PCB assembly requirements.</li>
+</ul>
+<h3 id="expected-benefit_1">Expected Benefit</h3>
+<p>Improving motor driver and power supply compatibility would allow the motor to operate at its intended supply voltage and improve the likelihood of reliable dispensing performance.</p>
+<hr />
+<h2 id="3-additional-electrical-test-points">3. Additional Electrical Test Points</h2>
+<h3 id="problem-identified_2">Problem Identified</h3>
+<p>The original PCB did not include dedicated test points for all important power and control signals.</p>
+<p>During troubleshooting, electrical measurements had to be taken directly from component pins, headers, and other accessible connections.</p>
+<p>This made it more difficult to isolate hardware problems and verify individual circuit functions.</p>
+<p>The external design review also recommended adding test points for ground and motor control signals.</p>
+<h3 id="proposed-v20-improvement_2">Proposed V2.0 Improvement</h3>
+<p>Dedicated and clearly labeled test points would be added to the schematic and PCB layout.</p>
+<table>
+<thead>
+<tr>
+<th>Test Point</th>
+<th>Signal</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TP1</td>
+<td>GND</td>
+<td>Provides a common measurement reference</td>
+</tr>
+<tr>
+<td>TP2</td>
+<td>VIN</td>
+<td>Verifies the main DC input voltage</td>
+</tr>
+<tr>
+<td>TP3</td>
+<td>+5V</td>
+<td>Verifies the regulated control voltage</td>
+</tr>
+<tr>
+<td>TP4</td>
+<td>DISPENSE_REQ</td>
+<td>Verifies the automatic dispensing request</td>
+</tr>
+<tr>
+<td>TP5</td>
+<td>MANUAL_BTN</td>
+<td>Verifies manual pushbutton operation</td>
+</tr>
+<tr>
+<td>TP6</td>
+<td>MOTOR_IN1</td>
+<td>Verifies the motor control output</td>
+</tr>
+<tr>
+<td>TP7</td>
+<td>Motor_Sleep</td>
+<td>Verifies the original DRV8874 sleep control signal</td>
+</tr>
+<tr>
+<td>TP8</td>
+<td>DEBUG_LED</td>
+<td>Verifies the external LED control signal</td>
+</tr>
+<tr>
+<td>TP9</td>
+<td>MOTOR_OUT1</td>
+<td>Verifies the motor driver output</td>
+</tr>
+<tr>
+<td>TP10</td>
+<td>MOTOR_OUT2</td>
+<td>Verifies the motor driver output</td>
+</tr>
+<tr>
+<td>TP11</td>
+<td>Motor_VREF</td>
+<td>Verifies the motor current regulation reference voltage</td>
+</tr>
+</tbody>
+</table>
+<p>The test points would be positioned in accessible locations to allow measurements using a digital multimeter or oscilloscope.</p>
+<h3 id="expected-benefit_2">Expected Benefit</h3>
+<p>Dedicated test points would make it easier to identify whether a hardware problem originates from the power supply, voltage regulator, microcontroller, communication interface, or motor driver.</p>
+<p>This would reduce troubleshooting time and improve the ability to validate individual subsystem functions.</p>
+<hr />
+<h2 id="4-additional-header-pins">4. Additional Header Pins</h2>
+<h3 id="problem-identified_3">Problem Identified</h3>
+<p>The original PCB provided a limited number of accessible connections for external testing and future expansion.</p>
+<p>Additional header pins were also recommended during the external design review.</p>
+<h3 id="proposed-v20-improvement_3">Proposed V2.0 Improvement</h3>
+<p>Hardware V2.0 would include additional header connections for power, ground, unused GPIO pins, and important control signals.</p>
+<table>
+<thead>
+<tr>
+<th>Header Connection</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>+5V</td>
+<td>Provides access to the regulated control supply</td>
+</tr>
+<tr>
+<td>VIN</td>
+<td>Provides access to the main DC supply</td>
+</tr>
+<tr>
+<td>GND</td>
+<td>Provides additional common ground connections</td>
+</tr>
+<tr>
+<td>Spare GPIO</td>
+<td>Supports future subsystem expansion</td>
+</tr>
+<tr>
+<td>MOTOR_IN1</td>
+<td>Provides access to the motor control signal</td>
+</tr>
+<tr>
+<td>Motor_Sleep</td>
+<td>Provides access to the motor driver sleep signal</td>
+</tr>
+<tr>
+<td>DISPENSE_REQ</td>
+<td>Supports external communication testing</td>
+</tr>
+</tbody>
+</table>
+<p>The header pins would be clearly labeled on the PCB silkscreen.</p>
+<h3 id="expected-benefit_3">Expected Benefit</h3>
+<p>Additional header pins would improve hardware accessibility, simplify external testing, and provide flexibility for future modifications without requiring a complete PCB redesign.</p>
+<hr />
+<h2 id="5-external-debug-led-improvement">5. External Debug LED Improvement</h2>
+<h3 id="problem-identified_4">Problem Identified</h3>
+<p>The original subsystem includes an external red debug LED intended to provide a visual indication of motor activation.</p>
+<p>During hardware troubleshooting, successful activation of the external LED was not established.</p>
+<p>The external design review also identified that the LED color was not specified in the original schematic.</p>
+<h3 id="proposed-v20-improvement_4">Proposed V2.0 Improvement</h3>
+<p>The external red debug LED circuit would be reviewed and verified before manufacturing the second PCB.</p>
+<p>The following improvements would be implemented:</p>
+<ul>
+<li>Clearly identify the LED color as red in the schematic.</li>
+<li>Verify the LED anode and cathode connections.</li>
+<li>Verify the LED footprint orientation.</li>
+<li>Verify the 330-ohm current-limiting resistor.</li>
+<li>Verify the RD1 microcontroller output configuration.</li>
+<li>Add a test point to the LED control signal.</li>
+<li>Independently test the LED circuit before testing the motor driver.</li>
+</ul>
+<p>The PCB silkscreen would also clearly indicate the LED polarity.</p>
+<h3 id="expected-benefit_4">Expected Benefit</h3>
+<p>A functional external debug LED would provide immediate visual feedback during dispensing and hardware troubleshooting.</p>
+<p>It would also help determine whether the microcontroller is processing dispensing requests independently of the motor driver.</p>
+<hr />
+<h2 id="6-power-regulation-and-thermal-management">6. Power Regulation and Thermal Management</h2>
+<h3 id="problem-identified_5">Problem Identified</h3>
+<p>The original subsystem uses an L7805CV linear voltage regulator to convert the main DC supply voltage into a regulated 5V output.</p>
+<p>Although the estimated control circuitry current is relatively low, the regulator dissipates electrical energy as heat because of the difference between its input and output voltages.</p>
+<p>The original power budget estimates approximately 0.518W of regulator heat dissipation during normal operation from a 12V supply.</p>
+<h3 id="proposed-v20-improvement_5">Proposed V2.0 Improvement</h3>
+<p>The following improvements would be considered for the second hardware revision:</p>
+<ul>
+<li>Verify the regulated 5V output before connecting the microcontroller.</li>
+<li>Measure the actual control circuitry current.</li>
+<li>Measure the regulator temperature during extended operation.</li>
+<li>Provide sufficient clearance around the regulator.</li>
+<li>Improve copper area where appropriate for thermal management.</li>
+<li>Verify the input and output filtering capacitors.</li>
+<li>Evaluate a switching voltage regulator if improved efficiency is required.</li>
+</ul>
+<p>A switching regulator could reduce power loss and heat generation compared with a linear regulator, although it would introduce additional circuit design considerations.</p>
+<h3 id="expected-benefit_5">Expected Benefit</h3>
+<p>Improved power regulation and thermal management would support reliable microcontroller operation and reduce the risk of excessive component temperatures.</p>
+<hr />
+<h2 id="7-motor-current-protection">7. Motor Current Protection</h2>
+<h3 id="problem-identified_6">Problem Identified</h3>
+<p>The selected FIT0492-B DC gearmotor can draw substantially more current during startup or stall conditions than during normal rated-load operation.</p>
+<p>The original power budget estimates the following motor currents:</p>
+<table>
+<thead>
+<tr>
+<th>Operating Condition</th>
+<th style="text-align: right;">Estimated Current</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No Load</td>
+<td style="text-align: right;">170mA</td>
+</tr>
+<tr>
+<td>Rated Load</td>
+<td style="text-align: right;">680mA</td>
+</tr>
+<tr>
+<td>Unregulated Stall</td>
+<td style="text-align: right;">2190mA</td>
+</tr>
+</tbody>
+</table>
+<p>A food dispensing mechanism may experience increased mechanical resistance if food becomes jammed.</p>
+<p>Without appropriate motor current protection, excessive current could damage the motor driver, motor, PCB traces, or other electrical components.</p>
+<h3 id="proposed-v20-improvement_6">Proposed V2.0 Improvement</h3>
+<p>Hardware V2.0 would include verification of the motor current regulation and protection circuitry.</p>
+<p>The following improvements would be considered:</p>
+<ul>
+<li>Verify the DRV8874 current regulation configuration.</li>
+<li>Verify the VREF voltage divider.</li>
+<li>Verify the IPROPI resistor value.</li>
+<li>Measure motor startup and rated-load current.</li>
+<li>Verify PCB trace and connector current ratings.</li>
+<li>Validate the input fuse rating.</li>
+<li>Implement a maximum motor activation duration.</li>
+<li>Consider adding motor current monitoring for jam detection.</li>
+</ul>
+<p>If motor current monitoring is implemented, the microcontroller could be programmed to stop the motor when an excessive current condition is detected.</p>
+<h3 id="expected-benefit_6">Expected Benefit</h3>
+<p>Improved motor current protection would reduce the risk of electrical damage and improve the reliability of the food dispensing mechanism during abnormal mechanical loading.</p>
+<hr />
+<h2 id="8-firmware-and-hardware-integration">8. Firmware and Hardware Integration</h2>
+<h3 id="problem-identified_7">Problem Identified</h3>
+<p>The motor-control firmware was designed to monitor the automatic dispensing request and manual pushbutton inputs and generate the appropriate motor control outputs.</p>
+<p>However, successful motor operation was not established during final hardware testing.</p>
+<p>The motor driver replacement also introduced a different control interface from the original DRV8874 design.</p>
+<h3 id="proposed-v20-improvement_7">Proposed V2.0 Improvement</h3>
+<p>The firmware would be reviewed alongside the updated motor driver schematic to ensure that the digital control signals match the selected motor driver's operating requirements.</p>
+<p>The following improvements would be implemented:</p>
+<ul>
+<li>Verify all GPIO assignments against the schematic.</li>
+<li>Verify the automatic dispensing request input.</li>
+<li>Verify manual pushbutton operation.</li>
+<li>Implement reliable pushbutton debouncing.</li>
+<li>Verify the external debug LED output.</li>
+<li>Verify the motor driver enable and sleep behavior.</li>
+<li>Initialize the motor outputs to a safe inactive state.</li>
+<li>Prevent unintended motor activation during startup.</li>
+<li>Verify the programmed dispensing duration.</li>
+<li>Consider implementing motor fault detection.</li>
+</ul>
+<p>Each firmware function would be tested independently before integrating the complete dispensing operation.</p>
+<h3 id="expected-benefit_7">Expected Benefit</h3>
+<p>Improved firmware and hardware integration would reduce control errors and make it easier to identify whether a problem originates from the firmware or electrical circuitry.</p>
+<hr />
+<h2 id="9-pcb-manufacturing-and-assembly-improvements">9. PCB Manufacturing and Assembly Improvements</h2>
+<h3 id="problem-identified_8">Problem Identified</h3>
+<p>The original PCB manufacturing process produced the physical board, but the motor driver footprint issue demonstrated that electrical design verification alone is not sufficient.</p>
+<p>A PCB can pass electrical and design rule checks while still containing a footprint that does not match the purchased component.</p>
+<h3 id="proposed-v20-improvement_8">Proposed V2.0 Improvement</h3>
+<p>Before manufacturing Hardware V2.0, the following verification process would be completed:</p>
+<ol>
+<li>Verify the schematic connections.</li>
+<li>Perform an Electrical Rules Check.</li>
+<li>Verify all manufacturer part numbers.</li>
+<li>Verify every component footprint.</li>
+<li>Compare component dimensions with manufacturer datasheets.</li>
+<li>Print the PCB layout at a 1:1 scale.</li>
+<li>Check the physical fit of major components.</li>
+<li>Verify PCB trace widths and clearances.</li>
+<li>Perform a Design Rules Check.</li>
+<li>Inspect the PCB using the KiCad 3D viewer.</li>
+<li>Verify the Gerber manufacturing files.</li>
+<li>Complete a final design review before ordering the PCB.</li>
+</ol>
+<p>Additional attention would be given to connector orientation, component polarity, silkscreen labeling, and accessibility during soldering.</p>
+<h3 id="expected-benefit_8">Expected Benefit</h3>
+<p>A more comprehensive verification process would reduce manufacturing errors, avoid unnecessary component replacement, and improve the likelihood of successful assembly.</p>
+<hr />
+<h2 id="10-improved-hardware-testing-procedure">10. Improved Hardware Testing Procedure</h2>
+<p>Hardware V2.0 would be tested using a structured sequence rather than immediately testing the complete subsystem.</p>
+<table>
+<thead>
+<tr>
+<th>Test Stage</th>
+<th>Test Description</th>
+<th>Expected Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Visual inspection</td>
+<td>Components correctly installed and oriented</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Continuity testing</td>
+<td>Intended connections verified</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Short-circuit testing</td>
+<td>No unintended shorts between power and ground</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Input voltage testing</td>
+<td>Correct main supply voltage</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Regulator testing</td>
+<td>Stable 5V output</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Microcontroller programming</td>
+<td>Firmware successfully programmed</td>
+</tr>
+<tr>
+<td>7</td>
+<td>External LED testing</td>
+<td>LED responds to RD1 output</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Pushbutton testing</td>
+<td>Correct digital input response</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Communication testing</td>
+<td>Automatic dispensing request detected</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Motor control signal testing</td>
+<td>Correct digital output behavior</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Motor driver testing</td>
+<td>Correct output response</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Motor operation testing</td>
+<td>Motor rotates as intended</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Integrated dispensing testing</td>
+<td>Automatic and manual dispensing operate correctly</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Current and temperature testing</td>
+<td>Electrical and thermal limits verified</td>
+</tr>
+</tbody>
+</table>
+<p>Testing would begin with individual circuit functions and progress toward complete system integration.</p>
+<p>This approach would help isolate faults and prevent multiple hardware issues from being investigated simultaneously.</p>
+<hr />
+<h2 id="hardware-v10-and-v20-comparison">Hardware V1.0 and V2.0 Comparison</h2>
+<table>
+<thead>
+<tr>
+<th>Design Feature</th>
+<th>Hardware V1.0</th>
+<th>Proposed Hardware V2.0</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Motor Driver Footprint</td>
+<td>Incompatible mounting arrangement</td>
+<td>Verified manufacturer-recommended footprint</td>
+</tr>
+<tr>
+<td>Motor Driver</td>
+<td>DRV8874 originally selected; FAN8100N attempted as replacement</td>
+<td>Correctly installed DRV8874 or suitable alternative</td>
+</tr>
+<tr>
+<td>Motor Supply</td>
+<td>12V intended; 9V used during replacement testing</td>
+<td>Compatible 12V motor supply</td>
+</tr>
+<tr>
+<td>Motor Connections</td>
+<td>Temporary jumper-wire connections during replacement testing</td>
+<td>Integrated and secure PCB connections</td>
+</tr>
+<tr>
+<td>Test Points</td>
+<td>Limited measurement accessibility</td>
+<td>Dedicated power and control signal test points</td>
+</tr>
+<tr>
+<td>Header Pins</td>
+<td>Limited additional connections</td>
+<td>Expanded power, ground, and GPIO headers</td>
+</tr>
+<tr>
+<td>Debug LED</td>
+<td>External LED activation not established</td>
+<td>Independently verified external red LED</td>
+</tr>
+<tr>
+<td>Voltage Regulation</td>
+<td>L7805CV linear regulator</td>
+<td>Verified thermal performance or switching regulator alternative</td>
+</tr>
+<tr>
+<td>Motor Protection</td>
+<td>Original current regulation design</td>
+<td>Verified current regulation and potential jam detection</td>
+</tr>
+<tr>
+<td>Firmware</td>
+<td>Intended timed dispensing control</td>
+<td>Verified motor control and improved fault handling</td>
+</tr>
+<tr>
+<td>Manufacturing Verification</td>
+<td>Original design verification</td>
+<td>Additional physical footprint verification</td>
+</tr>
+<tr>
+<td>Testing</td>
+<td>Hardware troubleshooting</td>
+<td>Structured subsystem testing procedure</td>
+</tr>
+<tr>
+<td>Expandability</td>
+<td>Limited</td>
+<td>Improved accessibility and expansion capability</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="contribution-to-product-requirements">Contribution to Product Requirements</h2>
+<p>The proposed Hardware V2.0 improvements support the overall Automatic Pet Food Dispenser product requirements by addressing the electrical and manufacturing limitations identified during the first hardware revision.</p>
+<p>The proposed improvements are intended to support:</p>
+<ul>
+<li>Reliable automatic food dispensing.</li>
+<li>Reliable manual food dispensing.</li>
+<li>Appropriate motor speed and torque.</li>
+<li>Stable electrical power delivery.</li>
+<li>Improved electrical protection.</li>
+<li>Easier hardware troubleshooting.</li>
+<li>Improved manufacturing and assembly.</li>
+<li>Reduced risk of hardware failure.</li>
+<li>Improved integration with the team's other subsystems.</li>
+<li>Future hardware and firmware expansion.</li>
+</ul>
+<p>These improvements would help develop a more reliable and maintainable motor-control subsystem.</p>
+<hr />
+<h2 id="conclusion">Conclusion</h2>
+<p>The first hardware revision provided valuable experience in electrical component selection, schematic design, PCB layout, manufacturing, soldering, firmware development, and hardware troubleshooting.</p>
+<p>The most significant limitation encountered was the incompatibility between the selected DRV8874 motor driver package and the footprint implemented on the manufactured PCB.</p>
+<p>The attempted FAN8100N replacement introduced additional voltage, current, wiring, and integration limitations.</p>
+<p>Hardware V2.0 would address these issues by implementing a verified motor driver footprint, improving electrical test accessibility, adding additional header pins, verifying the external debug LED, improving thermal management, and validating the motor protection circuitry.</p>
+<p>A structured hardware testing procedure would also be implemented to verify each electrical function independently before complete system integration.</p>
+<p>The proposed improvements demonstrate how lessons learned from the original hardware development process can be applied to a future engineering design iteration.</p>
+<p>Hardware V2.0 represents a proposed future revision rather than a manufactured or experimentally validated second PCB.</p>
 
 
 
@@ -874,7 +1879,8 @@
 
 
 
-
+  
+  
 
 
 
