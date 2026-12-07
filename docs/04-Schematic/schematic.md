@@ -7,7 +7,8 @@ title: Schematic
 This schematic is design to support .... (highlight functionally, power, and controller).The image is attached below
 
 
-<img width="1443" height="847" alt="Screenshot 2026-10-29 195758" src="https://github.com/user-attachments/assets/64eb6f42-87d5-43c8-9bfe-c6992b2597a5" />
+<img width="1220" height="815" alt="Screenshot 2026-12-06 185654" src="https://github.com/user-attachments/assets/f7d86a2d-b403-4f97-a56c-02d01f8422c7" />
+
 
 **Figure 01:** Showing my individual schematic.
 
