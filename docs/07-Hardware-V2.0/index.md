@@ -35,7 +35,7 @@ The original PCB was designed to integrate the power regulation, motor control, 
 
 ### Original Schematic
 
-<!-- Insert the original schematic image here -->
+<img width="1443" height="847" alt="Screenshot 2026-10-29 195758" src="https://github.com/user-attachments/assets/64eb6f42-87d5-43c8-9bfe-c6992b2597a5" />
 
 The original schematic provides the basis for identifying the proposed improvements for Hardware V2.0.
 
