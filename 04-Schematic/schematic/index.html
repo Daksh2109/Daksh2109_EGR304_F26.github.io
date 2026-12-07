@@ -83,7 +83,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#overview" class="md-skip">
+        <a href="#schematic-design" class="md-skip">
           Skip to content
         </a>
       
@@ -657,6 +657,8 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
@@ -685,6 +687,8 @@
   
   
   
+    
+  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -702,9 +706,54 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#resouces" class="md-nav__link">
+  <a href="#individual-schematic" class="md-nav__link">
     <span class="md-ellipsis">
-      Resouces
+      Individual Schematic
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#final-hardware-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Hardware Changes
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#external-design-review-feedback" class="md-nav__link">
+    <span class="md-ellipsis">
+      External Design Review Feedback
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#proposed-schematic-improvements" class="md-nav__link">
+    <span class="md-ellipsis">
+      Proposed Schematic Improvements
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      Resources
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Conclusion
     </span>
   </a>
   
@@ -987,6 +1036,8 @@
   
   
   
+    
+  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -1004,9 +1055,54 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#resouces" class="md-nav__link">
+  <a href="#individual-schematic" class="md-nav__link">
     <span class="md-ellipsis">
-      Resouces
+      Individual Schematic
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#final-hardware-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Hardware Changes
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#external-design-review-feedback" class="md-nav__link">
+    <span class="md-ellipsis">
+      External Design Review Feedback
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#proposed-schematic-improvements" class="md-nav__link">
+    <span class="md-ellipsis">
+      Proposed Schematic Improvements
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      Resources
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Conclusion
     </span>
   </a>
   
@@ -1035,14 +1131,48 @@
   
 
 
-  <h1>Schematic</h1>
-
+<h1 id="schematic-design">Schematic Design</h1>
 <h2 id="overview">Overview</h2>
-<p>This schematic is design to support .... (highlight functionally, power, and controller).The image is attached below</p>
-<p><img width="1220" height="815" alt="Screenshot 2026-12-06 185654" src="https://github.com/user-attachments/assets/f7d86a2d-b403-4f97-a56c-02d01f8422c7" /></p>
-<p><strong>Figure 01:</strong> Showing my individual schematic.</p>
-<h2 id="resouces">Resouces</h2>
-<p>The schematic as a PDF download is available <a href="../EGR%20304%20Pet%20Food%20Dispenser%20Individual%20subsystem%20%281%29.pdf"><em>here</em></a>, and the Zip folder of the project <a href="../EGR%20304%20Pet%20Food%20Dispenser%20Individual%20subsystem.zip"><em>here</em></a>.</p>
+<p>The individual schematic was designed to support the motor-control subsystem of the Automatic Pet Food Dispenser. The primary function of this subsystem is to control the DC gearmotor responsible for operating the food dispensing mechanism based on automatic dispensing requests from the team's control subsystem or manual activation through a pushbutton.</p>
+<p>The original schematic utilizes a 12V DC power supply to provide power to the motor driver and the DC gearmotor. An L7805CV linear voltage regulator converts the input voltage into a regulated 5V supply for the PIC18F57Q43 Curiosity Nano microcontroller and supporting control circuitry.</p>
+<p>The microcontroller monitors the automatic dispensing request and manual pushbutton inputs and generates digital control signals for the DRV8874 H-bridge motor driver. An external red LED is included to provide visual feedback during motor activation. Supporting resistors, capacitors, and an input protection fuse are incorporated to support electrical stability, signal conditioning, and circuit protection.</p>
+<h2 id="individual-schematic">Individual Schematic</h2>
+<p><img width="1220" height="815" alt="Individual Motor Control Subsystem Schematic" src="https://github.com/user-attachments/assets/f7d86a2d-b403-4f97-a56c-02d01f8422c7" /></p>
+<p><strong>Figure 01:</strong> Individual motor-control subsystem schematic used for the original PCB design and manufacturing.</p>
+<h2 id="final-hardware-changes">Final Hardware Changes</h2>
+<p>During PCB assembly, a physical incompatibility was identified between the selected DRV8874 motor driver package and the footprint implemented on the manufactured PCB. Although the DRV8874 was electrically suitable for the intended application, its physical dimensions prevented direct installation onto the PCB.</p>
+<p>To address this issue, a FAN8100N motor driver was attempted as a temporary replacement using external jumper-wire connections. The input supply voltage was reduced from 12V to 9V during replacement testing to accommodate the replacement motor driver's lower voltage rating. The replacement also introduced differences in pin configuration, control signals, and current capability. Successful motor operation was not established during hardware testing.</p>
+<p>The schematic shown above represents the original manufactured PCB design. The temporary motor driver replacement was not incorporated into a revised PCB layout.</p>
+<h2 id="external-design-review-feedback">External Design Review Feedback</h2>
+<p>During the external design review, several recommendations were provided to improve the schematic and overall hardware design. These included identifying the color of the external LED, providing additional header pins, and incorporating dedicated test points for ground and motor control signals.</p>
+<p>The external debug LED used in the subsystem is red and is connected to the RD1 microcontroller output through a 330-ohm current-limiting resistor. Clearly identifying the LED color in the schematic would improve component identification and documentation.</p>
+<p>Additional header pins for the regulated 5V supply, ground, unused GPIO pins, and important control signals would improve accessibility during hardware testing and provide flexibility for future expansion.</p>
+<p>Dedicated test points would also improve the ability to troubleshoot the subsystem. Recommended test point locations include GND, the 12V input supply, the regulated 5V supply, MOTOR_IN1, Motor_Sleep, MOTOR_OUT1, MOTOR_OUT2, DISPENSE_REQ, MANUAL_BTN, and DEBUG_LED. These test points would allow individual electrical signals to be measured using a digital multimeter or oscilloscope without directly probing component pins.</p>
+<p>Since the original PCB had already been manufactured, the additional test points and header pins were not physically implemented. These recommendations have instead been incorporated into the proposed Hardware V2.0 improvements.</p>
+<h2 id="proposed-schematic-improvements">Proposed Schematic Improvements</h2>
+<p>A future revision of the schematic would incorporate the following improvements:</p>
+<ul>
+<li>Correct the motor driver footprint to match the selected physical component.</li>
+<li>Clearly identify the external LED as red.</li>
+<li>Identify the selected voltage regulator as the L7805CV.</li>
+<li>Add dedicated ground, power, and motor control test points.</li>
+<li>Add additional power, ground, and GPIO header pins.</li>
+<li>Verify motor driver voltage and current compatibility.</li>
+<li>Improve motor current protection and thermal management.</li>
+<li>Improve accessibility for electrical measurements and troubleshooting.</li>
+<li>Verify all microcontroller pin assignments and motor driver control signals.</li>
+</ul>
+<p>These improvements would increase the reliability, manufacturability, accessibility, and maintainability of the motor-control subsystem.</p>
+<p>Additional details regarding the proposed improvements are available on the <a href="../../07-Hardware-V2.0/">Hardware V2.0</a> page.</p>
+<h2 id="resources">Resources</h2>
+<p>The following files provide access to the original schematic and complete electrical design project.</p>
+<ul>
+<li><a href="../EGR%20304%20Pet%20Food%20Dispenser%20Individual%20subsystem%20%281%29.pdf">Download High-Resolution Schematic (PDF)</a></li>
+<li><a href="../EGR%20304%20Pet%20Food%20Dispenser%20Individual%20subsystem.zip">Download Complete KiCad ECAD Project (ZIP)</a></li>
+</ul>
+<h2 id="conclusion">Conclusion</h2>
+<p>The original schematic established the electrical foundation for the individual motor-control subsystem by integrating power regulation, microcontroller control, motor driving circuitry, manual activation, and communication with the team's other subsystems.</p>
+<p>The hardware assembly process and external design review identified several opportunities for improvement. These findings have been documented and incorporated into the proposed Hardware V2.0 design to support a more reliable future hardware revision.</p>
 
 
 
